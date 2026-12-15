@@ -1,5 +1,5 @@
 # Inclusive Future: Strengths-Based Occupational Ranking Prototype
-Demo could be access through  this link https://inclusivefuture.netlify.app/
+Updated Demo could be access through  this link https://inclusivefuture.netlify.app/
 
 This repository contains the official code and reproducibility package for the paper:
 
