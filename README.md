@@ -1,5 +1,5 @@
 # Inclusive Future: Strengths-Based Occupational Ranking Prototype
-
+Demo could be access through  this link https://inclusivefuture.netlify.app/
 This repository contains the official code and reproducibility package for the paper:
 
 **"Inclusive Future: A Proof of Concept for a Strengths-Based Occupational Ranking Prototype for Disability-Inclusive Career Guidance"** (Accepted at the 2026 2nd International Conference on Data Science and Geoinformatics - ICDSG 2026).
